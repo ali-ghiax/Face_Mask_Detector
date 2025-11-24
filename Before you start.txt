@@ -1,0 +1,15 @@
+Run the “Build CNN Model” cell first
+
+This initializes and loads your trained CNN model into memory.
+
+Without this step, the detector won’t have a model to make predictions.
+
+Then run the “Detect Mask on Upload Image” cell
+
+This cell allows you to upload an image directly in Colab.
+
+The model then predicts whether people in the image are wearing masks.
+
+✅ Key point: You don’t need to re-run all the previous steps every time, as long as the CNN model 
+is already built and loaded. Just make sure the first cell that builds/loads the model has been executed 
+in that session.
